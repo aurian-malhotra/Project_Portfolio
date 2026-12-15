@@ -4,6 +4,18 @@ Showcasing technical projects in Aerospace Engineering
 ## About Me
 Hi, I'm Aurian Malhotra, a graduating Aerospace Engineering student at UC Davis. I have a strong background in structural design and analysis, stability analysis, and dynamic simulations, with hands-on experience in GNC and attitude control systems. I'm actively seeking roles in GNC, aerodynamics/CFD, and propulsion. This repository showcases my engineering projects, including MATLAB simulations, CAD models, circuit designs, and experimental results.
 
+### 🔹 Personal Projects
+
+**Quadrotor GNC: Python 6-DOF Simulator, Attitude Control Design, and F450 Build (in progress)**
+
+*Overview*
+- Built a 17-state nonlinear 6-DOF quadrotor simulator in Python from first principles (quaternion attitude, gyroscopic coupling, first-order motor lag, Quad X torque mixer), predicting every test result by hand before running it
+- Designing the attitude controller from requirements: bandwidth matched to ArduPilot's attitude response, with the rate-loop crossover and PI zero chosen from Bode analysis; a C++ implementation through pybind11 is planned
+- Implemented and validated a cascaded attitude controller on all three axes in an earlier MATLAB/Simulink 6-DOF model
+- Building the physical F450 quadrotor on ArduPilot in parallel (not yet flown)
+
+📂 **Files:** [Repository with code, handwritten derivations, and the MATLAB/Simulink model](https://github.com/aurian-malhotra/quad-gnc)
+
 ### 🔹 Industry Projects
 
 **Fixture Assembly for Drone Charging Station as  an Asylon Robotics Intern**
