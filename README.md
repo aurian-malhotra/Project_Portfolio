@@ -13,7 +13,7 @@ Hi, I'm Aurian Malhotra, a graduating Aerospace Engineering student at UC Davis.
 - Engineered custom components, including mounting plates, shafts, and bearing assemblies, and performed structural and deformation analyses to ensure strength, stability, and manufacturability
 - Resolved key design challenges involving center of gravity, load distribution, fastening methods, and tipping prevention, supported by extensive independent research and collaboration with engineers and suppliers
 
-📂 **Files:** [[For a full technical breakdown of the design process, challenges, and CAD images, see detailed report]](https://github.com/aurian-malhotra/Project_Porfolio/blob/main/Fixture%20Assembly%20Description.docx)
+📂 **Files:** [[For a full technical breakdown of the design process, challenges, and CAD images, see detailed report]](https://github.com/aurian-malhotra/Project_Portfolio/blob/main/Fixture%20Assembly%20Description.docx)
 
 ### 🔹 UC Davis Projects
 
@@ -40,7 +40,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Extracted quantitative shock angle measurements from Schlieren photography of supersonic wind tunnel experiments using a pixel-coordinate method, achieving agreement within 2° of analytical values across most conditions
 - Co-plotted all three methods on a theta-beta-M diagram and performed qualitative comparison of Schlieren images against CFD Mach contours across all nine cases, validating both computational setup and measurement technique
 
-📂 **Files:**[[Project Report]](https://github.com/aurian-malhotra/Project_Porfolio/blob/main/EAE%20198%20Project.docx)
+📂 **Files:**[[Project Report]](https://github.com/aurian-malhotra/Project_Portfolio/blob/main/EAE%20198%20Project.docx)
 
 **EAE 133 - Finite Element Methods in Aerospace Structures**
 
@@ -58,7 +58,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Derived and solved nodal energy balance equations to map temperature distribution across the core and handle
 - Visualized thermal gradients with contour plots and evaluated heat transfer to the user under varying convection conditions
 
-📂 **Files:** [[Contains derivations, numerical solutions, and final results of the 2D conduction analysis]](https://github.com/aurian-malhotra/Project_Porfolio/blob/main/Project%20(1).pdf)
+📂 **Files:** [[Contains derivations, numerical solutions, and final results of the 2D conduction analysis]](https://github.com/aurian-malhotra/Project_Portfolio/blob/main/Project%20(1).pdf)
 
 **EAE 129 - Stability and Control of Aerospace Vehicles: Simulation and Analysis of Aircraft Dynamic Characteristics**
 
@@ -67,7 +67,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Assessed stability margins, damping ratios, and eigenvalue analysis.
 - Developed visualizations of system response to various input conditions.
 
-📂 **Files:** [[MATLAB scripts, simulation results, stability analysis report.]](https://github.com/aurian-malhotra/Project_Porfolio/raw/refs/heads/main/EAE%20129%20Final%20Project%20Report.docx) 
+📂 **Files:** [[MATLAB scripts, simulation results, stability analysis report.]](https://github.com/aurian-malhotra/Project_Portfolio/raw/refs/heads/main/EAE%20129%20Final%20Project%20Report.docx) 
 
 **EAE 129 - Stability and Control of Aerospace Vehicles: Static Stability Analysis of a UAV**
 
@@ -76,7 +76,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Generated and analyzed plots of lift coefficient, moment coefficient, and stability margins.
 - Simulated UAV dynamic response using MATLAB to assess damping ratios, natural frequencies, and stability modes.
   
-📂 **Files:** [MATLAB scripts, Aerodynamic Data, and stability calculations.](https://github.com/aurian-malhotra/Project_Porfolio/raw/refs/heads/main/EAE%20129%20Midterm%20Report.docx)
+📂 **Files:** [MATLAB scripts, Aerodynamic Data, and stability calculations.](https://github.com/aurian-malhotra/Project_Portfolio/raw/refs/heads/main/EAE%20129%20Midterm%20Report.docx)
 
 **ENG 003 - Intro to Engineering Design: Soil Moisture Sensor**
 
@@ -85,7 +85,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Developed a circuit layout for environmental monitoring.
 - Analyzed sensor response to varying moisture levels.
 
-📂 **Files:** [3D models, circuit designs, sensor analysis report.](https://github.com/aurian-malhotra/Project_Porfolio/raw/refs/heads/main/ENG%203%20Poster.pptx)
+📂 **Files:** [3D models, circuit designs, sensor analysis report.](https://github.com/aurian-malhotra/Project_Portfolio/raw/refs/heads/main/ENG%203%20Poster.pptx)
 
 **ENG 004 - Engineering Graphics in Design: Desk Lamp CAD Modeling**
 
@@ -94,7 +94,7 @@ My role was GNC/ADCS lead. My contributions include:
 - Created and assembled multiple components, including an immovable on/off switch.
 - Applied engineering design principles to ensure realistic functionality and manufacturability.
 
-📂 **Files:** [Project Report.](https://github.com/aurian-malhotra/Project_Porfolio/raw/refs/heads/main/ENG%204%20Final%20Report%20-%20Desk%20Lamp.docx)
+📂 **Files:** [Project Report.](https://github.com/aurian-malhotra/Project_Portfolio/raw/refs/heads/main/ENG%204%20Final%20Report%20-%20Desk%20Lamp.docx)
 
 **Electronic Circuits and Systems (Circuits II)**
 In ENG 100, I gained hands-on experience with analog and digital circuits, focusing on both signal processing and circuit design. A key component of the course was learning how to use important electrical engineering equipment such as the digital multimeter, waveform function generator, and oscilloscope. These tools were essential for analyzing and testing various circuits throughout the course.
