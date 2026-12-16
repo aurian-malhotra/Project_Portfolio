@@ -54,6 +54,8 @@ Our team designed ODIN, a mission to inspect ESA's Solar Orbiter in its heliocen
 - Simulated stationkeeping at a 250 m radial hold point with a PD controller under two-body dynamics for both spacecraft, bounding the cost at about 0.016 m/s per 14-day inspection
 - Planned end-of-life disposal: a 3 cm/s prograde burn at periapsis that drifts ODIN into a heliocentric graveyard orbit, opening about 1,000 km of separation from Solar Orbiter in the first year
 
+📂 **Files:**[[Reports and Posters]](https://drive.google.com/drive/folders/1mKC43_SW2JdGN8005ldxALRMoMoGmLSc)
+
 **EAE 198 - Compressible Aerodynamics: Oblique Shock Wave Analysis Over a Supersonic Wedge**
 
 *Overview*
