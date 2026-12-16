@@ -2,7 +2,7 @@
 Showcasing technical projects in Aerospace Engineering
 
 ## About Me
-Hi, I'm Aurian Malhotra, a graduating Aerospace Engineering student at UC Davis. I have a strong background in structural design and analysis, stability analysis, and dynamic simulations, with hands-on experience in GNC and attitude control systems. I'm actively seeking roles in GNC, aerodynamics/CFD, and propulsion. This repository showcases my engineering projects, including MATLAB simulations, CAD models, circuit designs, and experimental results.
+Hi, I'm Aurian Malhotra. I graduated from UC Davis in June 2026 with a B.S. in Aerospace Engineering, and I'm looking for entry-level GNC and flight dynamics roles. My work centers on dynamics and control: a quadrotor simulator and attitude controller I'm building from first principles, spacecraft attitude control and relative-motion analysis from my senior design projects, and aircraft stability and control. This repository collects those projects, along with CAD, CFD, structural and circuits work from coursework and an internship.
 
 ### 🔹 Personal Projects
 
