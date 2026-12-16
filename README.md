@@ -50,8 +50,9 @@ My role was GNC/ADCS lead. My contributions include:
 
 Our team designed ODIN, a mission to inspect ESA's Solar Orbiter in its heliocentric orbit. My role was GNC/ADCS lead. My contributions include:
 - Designed the post-injection heliocentric orbit that trails Solar Orbiter 20 km along-track, initialized FreeFlyer from JPL Horizons elements, and validated the propagation against Horizons ephemerides
-- Modeled approach, hold, and departure relative motion in MATLAB with the Clohessy-Wiltshire state transition matrix, timing inspections near aphelion for low relative velocity and sizing burns to keep a safe separation from Solar Orbiter
-- Set up two-burn Lambert targeting in FreeFlyer for the heliocentric proximity operations, with LVLH trajectory plots of each phase
+- Solved each inspection's approach and departure as a two-impulse rendezvous with the Clohessy-Wiltshire state transition matrix in MATLAB, re-evaluating the mean motion at each maneuver epoch with both inspections timed near aphelion; the 589 m/s approach that closes the gap opened by the Venus flyby became the largest term in the delta-V budget
+- Simulated stationkeeping at a 250 m radial hold point with a PD controller under two-body dynamics for both spacecraft, bounding the cost at about 0.016 m/s per 14-day inspection
+- Planned end-of-life disposal: a 3 cm/s prograde burn at periapsis that drifts ODIN into a heliocentric graveyard orbit, opening about 1,000 km of separation from Solar Orbiter in the first year
 
 **EAE 198 - Compressible Aerodynamics: Oblique Shock Wave Analysis Over a Supersonic Wedge**
 
